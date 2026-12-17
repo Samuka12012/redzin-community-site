@@ -1,6 +1,6 @@
-# Redzin Community Site
+# Redzin Community GIF
 
-Landing page estática da comunidade Redzin, construída com Vite.
+O conteúdo público fica em `public/`. A página inicial redireciona diretamente para `public/pixel.gif`.
 
 ## Executar localmente
 
