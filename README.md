@@ -1,6 +1,6 @@
 # Redzin Community GIF
 
-O conteúdo público fica em `public/`. A página inicial redireciona diretamente para `public/pixel.gif`.
+O conteúdo público fica em `public/`. A página inicial exibe `public/pixel.gif` ocupando a tela inteira.
 
 ## Executar localmente
 
